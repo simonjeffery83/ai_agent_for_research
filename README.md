@@ -1,7 +1,3 @@
-Based on the project details provided in your notebook and the feedback from your reviewers, here is the updated README for **UdaPlay**.
-
----
-
 # UdaPlay: AI Game Industry Research Agent
 
 **UdaPlay** is an advanced AI Research Agent designed for the video game industry. It leverages an agentic workflow to answer complex questions by combining internal historical data with real-time web search capabilities.
